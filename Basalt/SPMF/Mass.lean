@@ -24,7 +24,7 @@ section mass
 
 @[simp]
 theorem mass_bot : Bot.bot (α := SPMF α).mass = 0 := by
-  simp only [mass, tsum_eq_zero_iff]
+  simp only [mass, ENNReal.tsum_eq_zero]
   solve_by_elim
 
 @[simp]
