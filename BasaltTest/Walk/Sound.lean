@@ -120,7 +120,7 @@ example : IsSoundFor (LeftistHeap.Tree.genLeftist lo) (LeftistHeap.Tree.isLeftis
   walk fixpoint [ArbNat.Nat.arbitrary.sound_complete.sound.obs]
   trace_state
   all_goals simp_all [LeftistHeap.Tree.isLeftist]
-  omega
+  all_goals omega
 
 /-! A generator defined by `match` on its seed: one goal per case, the seed replaced by its pattern. -/
 

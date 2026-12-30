@@ -103,7 +103,7 @@ example (n : Nat) : n - 1 ∈ SPMF.support (genPredOf n : SPMF Nat) := by
   rw [SPMF.mem_support_iff_may]
   walk
   trace_state
-  omega
+  all_goals omega
 
 /-! In the average algebra it stays in the bound, under the draw's sum. -/
 
